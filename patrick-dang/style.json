@@ -1,0 +1,109 @@
+{
+ "$note": "Positions and sizes are fractions of the frame (y 0 = top, 1 = bottom). Size = letter height / frame height. null = not measured. See STYLE.md for the full description.",
+ "creator": "Patrick Dang",
+ "format": {
+  "aspect": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "length_s_median": 80
+ },
+ "fonts": {
+  "captions": {
+   "family": "SF Pro (shape match, unconfirmed)",
+   "weight": [
+    500,
+    600
+   ],
+   "tracking_em": -0.02,
+   "free_lookalike": "Inter SemiBold"
+  },
+  "titles": {
+   "family": null,
+   "seen_as": "condensed serif, italic for one line"
+  }
+ },
+ "palette": {
+  "panel": "#050506",
+  "caption_ink": "#FFF9F1",
+  "caption_pill": "#DB522E",
+  "orange_glow": "#DF5B28",
+  "headline_ink": "#FBFBFA"
+ },
+ "captions": {
+  "stack": {
+   "words_per_caption": 3,
+   "lines": 1,
+   "case": "upper",
+   "cap_height": 0.0146,
+   "y": 0.52,
+   "fill": "#FFF9F1",
+   "pill": {
+    "color": "#DB522E",
+    "height": 0.053,
+    "radius_of_height": 0.2,
+    "pad_x_px_at_1080": 36,
+    "pad_y_px_at_1920": 37,
+    "width_range": [
+     0.25,
+     0.63
+    ]
+   },
+   "shadow": null,
+   "keyword_color": null,
+   "entrance": "cut",
+   "exit": "cut"
+  },
+  "close_up": {
+   "words_per_caption": [
+    3,
+    5
+   ],
+   "lines": 1,
+   "case": "sentence",
+   "size": 0.018,
+   "y": 0.585,
+   "fill": "#FFFFFF",
+   "box": null,
+   "shadow": null
+  }
+ },
+ "layouts": {
+  "stack": {
+   "share_range": [
+    0.74,
+    0.95
+   ],
+   "camera": {
+    "x": 0.0,
+    "y": 0.46,
+    "w": 1.0,
+    "h": 0.54,
+    "radius": 0
+   },
+   "face_height": 0.11,
+   "face_center_y": 0.67,
+   "head_pops_over": false
+  },
+  "close_up": {
+   "share_range": [
+    0.05,
+    0.14
+   ],
+   "face_height": 0.23,
+   "face_center_y": 0.35
+  }
+ },
+ "pacing": {
+  "cuts_per_min": 2.99,
+  "shot_median_s": 4.92,
+  "panel_change_every_s": [
+   2,
+   3
+  ]
+ },
+ "sound": {
+  "loudness_lufs": -14.4,
+  "speech_dbfs": -19.6,
+  "music_db": -38.65
+ }
+}

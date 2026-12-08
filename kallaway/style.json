@@ -1,0 +1,82 @@
+{
+ "$note": "Positions and sizes are fractions of the frame (y 0 = top, 1 = bottom). Size = letter height / frame height. null = not measured. See STYLE.md for the full description.",
+ "creator": "Kallaway",
+ "format": {
+  "aspect": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "length_s_median": 90
+ },
+ "fonts": {
+  "captions": {
+   "family": null,
+   "seen_as": "bold geometric sans, Inter or SF Pro Display Bold class",
+   "free_lookalike": "Inter Bold"
+  },
+  "headline_accent": {
+   "family": null,
+   "seen_as": "light italic serif"
+  }
+ },
+ "palette": {
+  "canvas": "#060606",
+  "text": "#FEFDFD",
+  "accent_red": "#B20008",
+  "pill_text": "#FDFBF8",
+  "second": "#283B56"
+ },
+ "captions": {
+  "words_per_caption": 1,
+  "lines": 1,
+  "size": 0.02,
+  "y": 0.658,
+  "y_close_up": 0.645,
+  "case": "sentence, as spoken",
+  "fill": "#FEFDFD",
+  "box": null,
+  "stroke": null,
+  "keyword_color": null,
+  "entrance": "cut",
+  "exit": "cut"
+ },
+ "layouts": {
+  "split": {
+   "share": 0.73,
+   "speaker_card": {
+    "x": 0.07,
+    "y": 0.73,
+    "w": 0.86,
+    "h": 0.21,
+    "radius_of_height": 0.131
+   },
+   "head_pops_over_card": true,
+   "canvas_grid_cell_of_width": 0.031
+  },
+  "close_up": {
+   "share": 0.27
+  }
+ },
+ "headline": {
+  "y_band": [
+   0.1185,
+   0.1604
+  ],
+  "size": 0.024,
+  "case": "title",
+  "italic_share": 0.36,
+  "pill": "#B20008"
+ },
+ "pacing": {
+  "cuts_per_min": 9.57,
+  "shot_median_s": 5.18,
+  "panel_change_every_s": [
+   1,
+   3
+  ]
+ },
+ "sound": {
+  "loudness_lufs": -14.2,
+  "speech_dbfs": -19.9,
+  "music_dbfs": -34.2
+ }
+}

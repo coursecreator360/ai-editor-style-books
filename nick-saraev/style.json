@@ -1,0 +1,124 @@
+{
+ "$note": "Positions and sizes are fractions of the frame (y 0 = top, 1 = bottom). Size = letter height / frame height. null = not measured. See STYLE.md for the full description.",
+ "creator": "Nick Saraev",
+ "format": {
+  "aspect": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "length_s_mean": 40
+ },
+ "fonts": {
+  "captions": {
+   "family": null,
+   "seen_as": "upright neo-grotesque sans"
+  },
+  "full_frame_and_ordinals": {
+   "family": null,
+   "seen_as": "bold serif italic, ALL CAPS"
+  }
+ },
+ "palette": {
+  "plate_wide": "#E7EBED",
+  "plate_inset": "#E1E9EC",
+  "caption_ink_on_plate": "#0F1113",
+  "caption_ink_on_dark": "#FDFCFC",
+  "accent": "#D77654",
+  "dark_field": "#10272A",
+  "blue_highlight": "#52A2D7"
+ },
+ "captions": {
+  "split": {
+   "case": "lower",
+   "fill": "#0F1113",
+   "x_height": 0.025,
+   "y": 0.47
+  },
+  "full_frame_wide": {
+   "case": "upper",
+   "face": "serif italic",
+   "fill": "#FDFDFD",
+   "cap_height": 0.044,
+   "y": 0.7
+  },
+  "full_frame_inset": {
+   "case": "lower",
+   "fill": "#ECF4FA",
+   "x_height": 0.029,
+   "y": 0.74
+  },
+  "close_up": {
+   "case": "lower",
+   "fill": "#FDFCFC",
+   "x_height": 0.029,
+   "y": 0.73
+  },
+  "words_per_caption_median": [
+   1,
+   2
+  ],
+  "lines": 1,
+  "box": null,
+  "entrance": "cut",
+  "exit": "cut"
+ },
+ "layouts": {
+  "split_wide": {
+   "share": 0.32,
+   "camera_panel": {
+    "x": 0.0,
+    "y": 0.626,
+    "w": 1.0,
+    "radius_of_width": 0.157
+   },
+   "screen_card": {
+    "x": 0.1,
+    "y": 0.156,
+    "w": 0.8,
+    "h": 0.253
+   }
+  },
+  "split_inset": {
+   "share": 0.32,
+   "camera_panel": {
+    "x": 0.054,
+    "y": 0.716,
+    "w": 0.891,
+    "radius_of_width": 0.13
+   },
+   "screen_card": {
+    "x": 0.077,
+    "y": 0.143,
+    "w": 0.865,
+    "h": 0.277
+   }
+  },
+  "full_frame_graphic": {
+   "share": 0.47,
+   "hold_median_s": 3.0
+  },
+  "close_up": {
+   "share": 0.21,
+   "hold_median_s": 1.6,
+   "face_height": 0.38,
+   "face_center_y": 0.46
+  }
+ },
+ "motion": {
+  "layout_change": "hard cut",
+  "entrance_shrink_in": {
+   "from_scale": 1.11,
+   "duration_s": 0.53,
+   "easing": "ease-out"
+  },
+  "entrance_rise": {
+   "distance": 0.011,
+   "duration_s": 0.37,
+   "easing": "ease-out"
+  },
+  "exit": "hard cut"
+ },
+ "pacing": {
+  "layout_switches_per_min": 18.7,
+  "graphic_events_per_10s": 6.6
+ }
+}

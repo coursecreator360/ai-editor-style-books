@@ -1,0 +1,59 @@
+{
+ "$note": "Positions and sizes are fractions of the frame (y 0 = top, 1 = bottom). Size = letter height / frame height. null = not measured. See STYLE.md for the full description.",
+ "creator": "Dan Koe",
+ "format": {
+  "aspect": "9:16",
+  "faceless": true,
+  "length_s_mean": 23
+ },
+ "fonts": {
+  "captions": {
+   "family": null,
+   "seen_as": "regular geometric sans, lower case"
+  }
+ },
+ "palette": {
+  "canvas": "#000000",
+  "graphics": "#FAFAFA",
+  "caption": "#FFFEFE"
+ },
+ "captions": {
+  "words_per_caption": [
+   1,
+   3
+  ],
+  "lines": 1,
+  "case": "lower",
+  "x_height": 0.0125,
+  "y": 0.77,
+  "box": null,
+  "keyword_color": null
+ },
+ "layouts": {
+  "black_canvas": {
+   "share": 0.98
+  }
+ },
+ "motion": {
+  "default": "morph from previous picture into the next",
+  "entrance_drop_grow": {
+   "from_scale": 0.81,
+   "duration_s": 0.23,
+   "easing": "ease-out"
+  },
+  "entrance_grow": {
+   "from_scale": 0.94,
+   "duration_s": 0.07,
+   "easing": "ease-out"
+  },
+  "exit_shrink": {
+   "to_scale": 0.86,
+   "duration_s": 0.1,
+   "easing": "linear"
+  }
+ },
+ "pacing": {
+  "graphic_change_gap_median_s": 2.8,
+  "graphics_coverage": 0.77
+ }
+}
